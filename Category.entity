@@ -1,0 +1,8 @@
+// Entity 
+
+// @DbTable(T_CATEGORY)
+@DbTable(t_category)
+Category {
+  code : short { @Id @NotNull };  
+  name : string { @Size(60) } ; 
+}
